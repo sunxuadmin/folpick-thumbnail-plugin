@@ -1,4 +1,6 @@
-# Folpick Design Thumbnails · 拾格设计缩略图插件
+# Design Thumbnails for Serpent · Serpent 设计文件缩略图
+
+Folpick（拾格）维护的第三方 Serpent 插件，用于在 macOS 上显示设计文件的缩略图和静态预览。原版 Serpent 的适配情况请以对应版本的实测记录为准。
 
 Local thumbnail and preview plugin for Folpick on Apple Silicon macOS. 一个 ZIP 提供六种设计文件的缩略图和静态预览，全部在本机处理。
 
