@@ -1,0 +1,54 @@
+{
+  "manifestVersion": 1,
+  "id": "com.folpick.thumbnails",
+  "version": "0.1.0",
+  "name": "拾格 · 设计缩略图 / Design Thumbnails",
+  "description": "CDR CorelDRAW、SketchUp SKP、AutoCAD DWG DXF、Krita KRA 和 OpenRaster ORA 的本地缩略图与封面预览。",
+  "author": "Folpick",
+  "license": "MIT",
+  "engines": {
+    "serpent": ">=0.3.9 <0.4.0",
+    "pluginApi": 1
+  },
+  "runtime": {
+    "mode": "unrestricted",
+    "entry": "entry/main.cjs",
+    "instanceScope": "library"
+  },
+  "permissions": [
+    "library.read",
+    "asset.read",
+    "content.read",
+    "data.files",
+    "preview.provider",
+    "thumbnail.provider"
+  ],
+  "contributes": {
+    "providers": [
+      {
+        "id": "design-thumbnails-thumbnail",
+        "kind": "thumbnail",
+        "extensions": [
+          ".cdr",
+          ".skp",
+          ".dwg",
+          ".dxf",
+          ".kra",
+          ".ora"
+        ]
+      },
+      {
+        "id": "design-thumbnails-preview",
+        "kind": "preview",
+        "extensions": [
+          ".cdr",
+          ".skp",
+          ".dwg",
+          ".dxf",
+          ".kra",
+          ".ora"
+        ]
+      }
+    ]
+  }
+}

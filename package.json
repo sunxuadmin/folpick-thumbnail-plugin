@@ -1,0 +1,31 @@
+{
+  "name": "folpick-thumbnail-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "CDR CorelDRAW、SketchUp SKP、AutoCAD DWG DXF、Krita KRA 和 OpenRaster ORA 的本地缩略图与封面预览。",
+  "keywords": [
+    "folpick",
+    "serpent-plugin",
+    "thumbnail",
+    "preview",
+    "coreldraw",
+    "cdr",
+    "sketchup",
+    "skp",
+    "autocad",
+    "dwg",
+    "dxf",
+    "krita",
+    "openraster",
+    "digital-asset-management"
+  ],
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "openskp": "1.7.0",
+    "rolldown": "1.1.5",
+    "yauzl": "3.4.0"
+  }
+}
